@@ -43,4 +43,4 @@ market data and risk-system architectures.
 
 ## Contact
 
-![https://www.linkedin.com/in/sylvio-campos-neto/ | LinkedIn] · s.camposn@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sylvio-campos-neto/) · s.camposn@gmail.com
